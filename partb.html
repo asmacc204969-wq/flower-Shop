@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Operations</title>
+</head>
+<body>
+    <h2>Student Array Operations</h2>
+    <button onclick="arrayOperations()">Run Array Operations</button>
+
+    <script>
+    function arrayOperations() {
+        // 1. Declare an array with 5 student names
+        var students = ["John", "George", "Jill", "Jack", "Eve"];
+        console.log("Original array:", students);
+
+        // 2. Add the name "Alice" to the array
+        students.push("Alice");
+        console.log("After adding Alice:", students);
+
+        // 3. Remove the student "Jill" from the array
+        var index = students.indexOf("Jill");
+        if (index !== -1) {
+            students.splice(index, 1);
+        }
+        console.log("After removing Jill:", students);
+
+        // 4. Count the number of elements in the array
+        var count = students.length;
+        console.log("Number of students:", count);
+
+        // 5. Display the names in ascending (alphabetical) order
+        var sortedStudents = students.slice().sort();
+        console.log("Sorted student names:", sortedStudents);
+
+        // Display results on the page
+        document.body.innerHTML += "<p>Original array: " + students + "</p>";
+        document.body.innerHTML += "<p>Number of students: " + count + "</p>";
+        document.body.innerHTML += "<p>Sorted names: " + sortedStudents.join(", ") + "</p>";
+    }
+    </script>
+</body>
+</html>
